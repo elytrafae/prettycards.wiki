@@ -8,6 +8,7 @@ Well, my API also uses Underscript's event system in order to communicate when t
 So, how does one make an Underscript Plug-In?
 
 Well, after you have your userscript, all you have to do is type in something along the lines of:
+
 `var plugin = window.underscript.plugin("THE_NAME_OF_MY_PLUGIN");`
 
 This will register that you want to do stuff with underscript, and it gives you the plug-in object to work with.
